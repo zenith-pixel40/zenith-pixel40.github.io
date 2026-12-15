@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>考古部落农村老头_田野考古乡村记录_农村古村遗址探索</title>
+<meta name="description" content="考古部落农村老头：记录田野考古与乡村古村遗址，分享农村老头口述历史、陶片石器辨鉴、探访手记与部落活动，让乡土记忆有据可循。">
+<meta name="keywords" content="考古部落,农村老头,田野考古,古村遗址,乡村口述历史,陶片石器">
+<meta name="author" content="考古部落农村老头">
+<meta property="og:title" content="考古部落农村老头_田野考古乡村记录">
+<meta property="og:description" content="记录田野考古与乡村古村遗址，分享农村老头口述历史与探访手记。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.kaogubuluo-laotou.cn/">
+<style>
+:root{
+  --ink:#23262b;
+  --ink-soft:#4c525c;
+  --paper:#f4f2ec;
+  --card:#fffdf8;
+  --brand:#8a5a2b;
+  --brand-deep:#5f3c1a;
+  --brand-light:#d8b183;
+  --accent:#2f6f5e;
+  --accent-soft:#e3efe9;
+  --line:#ddd7cb;
+  --radius:14px;
+  --shadow:0 10px 26px rgba(53,40,25,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,242,236,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:1px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:.95rem;display:grid;place-items:center;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-deep);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:inline-block;padding:.4rem .7rem;border-radius:999px;
+  font-size:.97rem;color:var(--ink-soft);
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#3a2a1c 0%,#5f3c1a 45%,#2f6f5e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(216,177,131,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  max-width:1180px;margin:0 auto;padding:clamp(2.4rem,6vw,5rem) 1.1rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.3;margin:0 0 .9rem;letter-spacing:1px}
+.hero p{color:#f2ece2;font-size:clamp(.98rem,1.6vw,1.1rem);margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:0;border-radius:999px;padding:.7rem 1.35rem;
+  font-size:.98rem;font-weight:700;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand-light);color:#3a2712}
+.btn-primary:hover{background:#ecc99d;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-fig{
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 18px 40px rgba(0,0,0,.32);
+  border:3px solid rgba(255,255,255,.18);
+}
+.hero-stats{
+  position:relative;z-index:2;
+  max-width:1180px;margin:0 auto;padding:0 1.1rem 2.4rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:.9rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:#fff}
+.stat span{font-size:.85rem;color:#e8ddcf}
+/* sections */
+section{max-width:1180px;margin:0 auto;padding:clamp(2.6rem,5.5vw,4.2rem) 1.1rem}
+.sec-head{margin-bottom:1.6rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,3vw,1.95rem);margin:0 0 .5rem;letter-spacing:.5px;position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.25em;bottom:.25em;width:5px;border-radius:3px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.sec-head p{color:var(--ink-soft);margin:0;max-width:60em}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-text h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--brand-deep)}
+.about-text p{color:var(--ink-soft);margin:0 0 .9rem}
+.tag-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.tag{
+  background:var(--accent-soft);color:var(--brand-deep);border:1px solid #cfe0d9;
+  border-radius:999px;padding:.25rem .8rem;font-size:.85rem;
+}
+/* filter + cards */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.search-box{display:flex;gap:.4rem;flex:1 1 240px;max-width:380px}
+.search-box input{
+  flex:1;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-box button{
+  background:var(--brand-deep);color:#fff;border:0;border-radius:10px;padding:.6rem 1rem;font-size:.92rem;
+}
+.filters{display:flex;gap:.45rem;flex-wrap:wrap}
+.filter-btn{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.38rem .9rem;font-size:.88rem;color:var(--ink-soft);transition:.18s;
+}
+.filter-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#e7e1d5}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body .kicker{font-size:.78rem;color:var(--accent);letter-spacing:.5px;font-weight:700}
+.card-body h3{font-size:1.06rem;margin:.35rem 0 .55rem;line-height:1.45}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .9rem}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft);flex-wrap:wrap}
+.mini-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.22rem .7rem;font-size:.82rem;color:var(--ink-soft);transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.mini-btn.liked{background:#fbe8e2;border-color:#e2a894;color:#a8452a}
+.mini-btn.saved{background:var(--accent-soft);border-color:#a9ccbf;color:var(--brand-deep)}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;
+}
+/* field notes */
+.notes{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.note{
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand-light);
+  border-radius:var(--radius);padding:1.15rem 1.2rem;
+}
+.note h3{margin:.1rem 0 .5rem;font-size:1.05rem}
+.note p{margin:0 0 .8rem;font-size:.93rem;color:var(--ink-soft)}
+.note .note-foot{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}
+/* timeline */
+.timeline{position:relative;padding-left:1.4rem;margin-top:.4rem}
+.timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{list-style:none;position:relative;margin-bottom:1.3rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.4rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--paper),0 0 0 6px var(--brand-light);
+}
+.timeline b{color:var(--brand-deep)}
+.timeline p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.93rem}
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s ease}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#5f3c1a,#2f6f5e);color:#fff;
+  border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:1.5rem;align-items:center;
+  margin:0 1.1rem 2.6rem;max-width:1180px;margin-left:auto;margin-right:auto;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.8vw,1.7rem)}
+.cta-band p{margin:0;color:#eee3d4;font-size:.96rem}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 150px;padding:.65rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;
+}
+.cta-form input::placeholder{color:#e7dbcb}
+.cta-form button{
+  background:var(--brand-light);color:#3a2712;border:0;border-radius:10px;padding:.65rem 1.1rem;font-weight:700;
+}
+.form-hint{font-size:.85rem;color:#e6d9c8;margin-top:.5rem;min-height:1.2em}
+/* footer */
+.site-footer{background:#241c14;color:#cfc6b8;padding:2.4rem 1.1rem 1.4rem}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1.02rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.site-footer a{color:#d8c9b5}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1180px;margin:1.6rem auto 0;padding-top:1rem;border-top:1px solid #3b2f21;
+  font-size:.84rem;color:#a4977f;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#241c14;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand-deep);color:#fff;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+/* media */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding-top:2.6rem}
+  .hero-fig{order:-1;max-width:520px}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    flex-basis:100%;margin-left:0;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 0}
+  .main-nav a{display:block;padding:.6rem .4rem;border-bottom:1px solid var(--line);border-radius:0}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .notes{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  body{font-size:15.5px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"考古部落农村老头",
+  "alternateName":"考古部落",
+  "url":"https://www.kaogubuluo-laotou.cn/",
+  "description":"记录田野考古与乡村古村遗址，分享农村老头口述历史、陶片石器辨鉴与探访手记。",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "knowsAbout":["田野考古","古村遗址","乡村口述历史","陶片石器辨识","考古部落"],
+  "address":{"@type":"PostalAddress","addressLocality":"河北","addressCountry":"CN"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="mark">殷</span>考古部落农村老头</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">部落简介</a></li>
+        <li><a href="#records">田野记录</a></li>
+        <li><a href="#notes">手记与辨鉴</a></li>
+        <li><a href="#timeline">走访时间线</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <h1 id="heroTitle">考古部落农村老头：在田间地头记录一段段乡土往事</h1>
+      <p>考古部落农村老头是一支扎根乡村的田野观察小组。我们同村里七八十岁的老人一起蹲在田埂上，捡拾陶片、辨认石器、回忆老窑口的方位，把濒临消失的乡土记忆写成可查、可读、可传的记录。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#records">查看田野记录</a>
+        <a class="btn btn-ghost" href="#join">成为记录者</a>
+      </div>
+    </div>
+    <figure class="hero-fig">
+      <img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?auto=format&fit=crop&w=900&q=70" alt="农村老头在古村遗址旁的土坡上端详一块出土陶片" loading="eager" width="900" height="600">
+    </figure>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><b>126</b><span>走访过的自然村</span></div>
+    <div class="stat"><b>1,480</b><span>份老人口述录音</span></div>
+    <div class="stat"><b>9,300</b><span>件陶石器标本登记</span></div>
+    <div class="stat"><b>12</b><span>年田野坚持</span></div>
+  </div>
+</section>
+
+<main id="main">
+
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="sec-head">
+    <h2 id="aboutTitle">考古部落农村老头是谁</h2>
+    <p>我们不是博物馆，也不是考古队，而是由村里的老人、返乡青年与田野爱好者组成的民间记录部落。每一处灰烬层、每一圈夯土、每一句“我小时候这儿还是个窑”的话，都是我们关心的对象。</p>
+  </div>
+  <div class="about-grid">
+    <figure>
+      <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=70" alt="农村老头蹲在村庄老院落前翻看手写的乡土记录本" loading="lazy" width="900" height="600">
+    </figure>
+    <div class="about-text">
+      <h3>让老人口中的地名重新落到地图上</h3>
+      <p>很多古村遗址并没有被正式命名，它们只存在于老人的口语里：老窑坡、灰坑地、瓦片梁、石镢沟。考古部落农村老头的工作，就是把这些模糊的说法一个个问清楚，标出方位、步测距离、拍照留档，再与地方志、地名志比对。</p>
+      <h3>从“看见”到“看懂”</h3>
+      <p>我们坚持三条规矩：不擅自挖掘、不带走标本、不对外交易。田野里能看到的陶片、石核、炭屑、红烧土，我们只做原地观察与登记；农村老头口述的内容，我们注明讲述人、时间与地点，存疑的地方如实标为“待考”。</p>
+      <h3>部落成员构成</h3>
+      <p>目前部落有固定记录者四十三人，其中六十岁以上的乡村老人二十一人，他们承担最关键的向导与讲解工作；其余成员负责摄影、测绘、转录与资料整理，让田野考古的成果能被更多人读懂。</p>
+      <div class="tag-row">
+        <span class="tag">田野考古</span>
+        <span class="tag">古村遗址</span>
+        <span class="tag">乡村口述历史</span>
+        <span class="tag">陶片石器辨鉴</span>
+        <span class="tag">乡土记忆</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="records" aria-labelledby="recordsTitle">
+  <div class="sec-head">
+    <h2 id="recordsTitle">田野记录：村头、河湾与土坡上的发现</h2>
+    <p>下面是我们近期整理的田野记录。可以用关键词搜索地名或器物名，也可以按类别筛选；觉得有价值的记录，欢迎点一下“赞”或“收藏”，方便之后回看。</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="search-box">
+      <label for="searchInput" class="skip">搜索田野记录</label>
+      <input id="searchInput" type="search" placeholder="搜索地名、器物，如 野场、陶片、石镢" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <div class="filters" role="group" aria-label="按类别筛选">
+      <button class="filter-btn active" data-filter="all" type="button">全部</button>
+      <button class="filter-btn" data-filter="site" type="button">古村遗址</button>
+      <button class="filter-btn" data-filter="find" type="button">陶石器</button>
+      <button class="filter-btn" data-filter="oral" type="button">老人口述</button>
+      <button class="filter-btn" data-filter="walk" type="button">走访路线</button>
+    </div>
+  </div>
+
+  <div class="cards" id="cardGrid">
+    <article class="card" data-cat="site" data-text="野场村老窑坡 灰坑 红烧土 夯土 古村遗址 河北">
+      <figure><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="野场村老窑坡露出的红烧土与灰坑剖面" loading="lazy" width="800" height="500"></figure>
+      <div class="card-body">
+        <span class="kicker">古村遗址</span>
+        <h3>野场村老窑坡：红烧土里的一截窑壁</h3>
+        <p>雨水冲开的沟壁露出成层的红烧土，夹着密集的细碎陶片。村中老人回忆此处旧称“窑上”，我们据此记录了窑口的大致范围与朝向。</p>
+        <div class="card-meta">
+          <span>2026-11-18</span>
+          <button class="mini-btn like-btn" type="button" data-count="37">♥ 赞 <span class="num">37</span></button>
+          <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="find" data-text="石镢 石核 打制石器 河湾 磨制 田野考古 河滩">
+      <figure><img src="https://images.unsplash.com/photo-1518467166778-b88f373ffec7?auto=format&fit=crop&w=800&q=70" alt="河滩上采集并原地登记的打制石核与石镢残片" loading="lazy" width="800" height="500"></figure>
+      <div class="card-body">
+        <span class="kicker">陶石器</span>
+        <h3>河湾滩地上的石镢与石核</h3>
+        <p>枯水期河滩出露大量砾石，其中三件有明显打制痕迹的石核、一件残断的磨制石镢。记录者现场比对照片，判断其与周边台地遗址相关联。</p>
+        <div class="card-meta">
+          <span>2026-11-06</span>
+          <button class="mini-btn like-btn" type="button" data-count="52">♥ 赞 <span class="num">52</span></button>
+          <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="oral" data-text="农村老头 口述历史 集市 石桥 瓦窑 老地名 乡村">
+      <figure><img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=70" alt="农村老头坐在村口石阶上讲述旧时集市与石桥的位置" loading="lazy" width="800" height="500"></figure>
+      <div class="card-body">
+        <span class="kicker">老人口述</span>
+        <h3>“四十年前这儿是个集市”</h3>
+        <p>八十二岁的讲述人指认了旧集市的四至，并回忆起河道改线前后石桥的位置。我们据此绘制了简易示意图，作为后续走访的对照底图。</p>
+        <div class="card-meta">
+          <span>2026-10-29</span>
+          <button class="mini-btn like-btn" type="button" data-count="64">♥ 赞 <span class="num">64</span></button>
+          <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="walk" data-text="走访路线 步测 台地 沟渠 探访手记 田野考古 徒步">
+      <figure><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=70" alt="从高处俯瞰村庄台地与沟渠分布的探访路线" loading="lazy" width="800" height="500"></figure>
+      <div class="card-body">
+        <span class="kicker">走访路线</span>
+        <h3>一条三小时的台地步测路线</h3>
+        <p>从村东水井出发，沿旧沟渠上行至二级台地，再折向西北的土梁。步行约三点二公里，沿途记录六处散落陶片点，均有定位与照片。</p>
+        <div class="card-meta">
+          <span>2026-10-12</span>
+          <button class="mini-btn like-btn" type="button" data-count="29">♥ 赞 <span class="num">29</span></button>
+          <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="find" data-text="灰陶 绳纹 陶片 口沿 腹片 器型 辨鉴 村落">
+      <figure><img src="https://images.unsplash.com/photo-1578926288207-a90a5366759d?auto=format&fit=crop&w=800&q=70" alt="桌面上按器型分类摆放的灰陶绳纹陶片标本" loading="lazy" width="800" height="500"></figure>
+      <div class="card-body">
+        <span class="kicker">陶石器</span>
+        <h3>灰陶绳纹：从口沿读到器型</h3>
+        <p>一批来自村北土坡的灰陶片，以绳纹为主，夹少量弦纹。通过口沿弧度与胎厚，初步判断包含罐、盆两类器型，年代与周边遗址大体接近。</p>
+        <div class="card-meta">
+          <span>2026-09-27</span>
+          <button class="mini-btn like-btn" type="button" data-count="41">♥ 赞 <span class="num">41</span></button>
+          <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="site" data-text="古村遗址 井 台地 夯土 村落 变迁 老人 记忆">
+      <figure><img src="https://images.unsplash.com/photo-1504491687713-4c9a0a19d58f?auto=format&fit=crop&w=800&q=70" alt="废弃老院落中的石砌水井与周围夯土台地" loading="lazy" width="800" height="500"></figure>
+      <div class="card-body">
+        <span class="kicker">古村遗址</span>
+        <h3>老井、夯土台与村落的两次迁徙</h3>
+        <p>老人口述村庄曾因水患整体北迁，留下一片夯土台地与石砌水井。我们将口述时间点与地名志中的记载相互参照，整理出一份迁徙年表。</p>
+        <div class="card-meta">
+          <span>2026-09-08</span>
+          <button class="mini-btn like-btn" type="button" data-count="33">♥ 赞 <span class="num">33</span></button>
+          <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="notes" aria-labelledby="notesTitle">
+  <div class="sec-head">
+    <h2 id="notesTitle">手记与辨鉴：田野里的小知识</h2>
+    <p>田野考古不只是寻找器物，更是学习如何观察、如何提问。下面几篇手记，来自考古部落农村老头成员日常的田间笔记，欢迎复制链接分享给同好。</p>
+  </div>
+  <div class="notes">
+    <article class="note" data-cat="find">
+      <h3>看到陶片先做什么</h3>
+      <p>第一件事不是捡起来。先看位置：它在坡上、沟底还是田垄间？再看伴随物：有没有炭屑、红烧土、兽骨、碎砾石。最后才是拍照记录。原地不动，远比带走一片陶更有价值，因为上下文一旦破坏就再也补不回来。</p>
+      <div class="note-foot">
+        <button class="mini-btn like-btn" type="button" data-count="18">♥ 赞 <span class="num">18</span></button>
+        <button class="mini-btn copy-btn" type="button" data-link="#notes">⧉ 复制链接</button>
+      </div>
+    </article>
+    <article class="note" data-cat="oral">
+      <h3>怎么和老人聊出有用的信息</h3>
+      <p>不要一上来就问“这里出过什么文物”。可以问“您小时候在哪放羊”“哪儿的地最不好种”“哪年发过大水”。地名、农事、灾荒的记忆里，常常藏着遗址方位和地形变化的关键线索。</p>
+      <div class="note-foot">
+        <button class="mini-btn like-btn" type="button" data-count="26">♥ 赞 <span class="num">26</span></button>
+        <button class="mini-btn copy-btn" type="button" data-link="#notes">⧉ 复制链接</button>
+      </div>
+    </article>
+    <article class="note" data-cat="site">
+      <h3>红烧土为什么值得注意</h3>
+      <p>大片的红烧土往往与用火行为有关，可能对应窑、灶或房址。观察时要看层位厚度、颜色深浅和夹杂物，还要注意周围是否伴随灰坑。村里老人常把这类地方叫作“窑上”“火地”，这些口语名称是很好的起点。</p>
+      <div class="note-foot">
+        <button class="mini-btn like-btn" type="button" data-count="21">♥ 赞 <span class="num">21</span></button>
+        <button class="mini-btn copy-btn" type="button" data-link="#notes">⧉ 复制链接</button>
+      </div>
+    </article>
+    <article class="note" data-cat="walk">
+      <h3>步测与简易测绘的习惯</h3>
+      <p>没有专业设备时，步测配合指北针同样能画出示意图：先记两点间步数，再用自然物作参照，如大树、石碾、机井房。示意图上标明时间、天气和观察人，日后复核时这些细节会派上大用场。</p>
+      <div class="note-foot">
+        <button class="mini-btn like-btn" type="button" data-count="15">♥ 赞 <span class="num">15</span></button>
+        <button class="mini-btn copy-btn" type="button" data-link="#notes">⧉ 复制链接</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="timeline" aria-labelledby="timelineTitle">
+  <div class="sec-head">
+    <h2 id="timelineTitle">走访时间线：十二年，一条缓慢向前的路</h2>
+    <p>从最初的三人小队到如今的记录部落，我们把每一年的关键节点留下来，作为对田野和老人的交代。</p>
+  </div>
+  <ul class="timeline">
+    <li>
+      <b>2014 年 · 从一口老井开始</b>
+      <p>第一次跟随村里老人实地寻找旧村落位置，拍下三十余张照片，写成了第一批手写记录。</p>
+    </li>
+    <li>
+      <b>2017 年 · 建立标本登记册</b>
+      <p>开始统一编号登记陶片、石核与采集点信息，规定所有标本只观察、不带走，并对外公开部分记录。</p>
+    </li>
+    <li>
+      <b>2020 年 · 口述录音常态化</b>
+      <p>为六十岁以上讲述人建立档案，注明姓名、年龄、讲述时间与地点，累计保存录音与转写稿。</p>
+    </li>
+    <li>
+      <b>2023 年 · 古村遗址共查计划</b>
+      <p>联合周边数个村庄的老人逐村核实地名，绘制简易分布图，修正了多处旧志记载中的方位偏差。</p>
+    </li>
+    <li>
+      <b>2026 年 · 公开田野手记</b>
+      <p>发布在线田野记录与辨鉴手记，邀请更多人参与监督与补充，目前已有十二个自然村完成首轮复核。</p>
+    </li>
+  </ul>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="sec-head">
+    <h2 id="faqTitle">常见疑问</h2>
+    <p>关于参与方式、标本处理与记录规范，来访者最常问的几个问题都在这里。</p>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q" type="button" aria-expanded="false">在田里捡到陶片可以带回家吗？</button>
+    <div class="faq-a">不建议带走。器物一旦离开原位，它和地层、周边遗存的关系就断了。更合适的做法是拍照、记录位置与日期，把信息交给当地文物部门或我们的登记邮箱。</div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-q" type="button" aria-expanded="false">考古部落农村老头的记录可靠吗？</button>
+    <div class="faq-a">我们每一条记录都注明讲述人、时间、地点与记录者，辨鉴结论给出依据并标注存疑之处。部落方法上参考田野考古的基本规范，但不替代专业机构的认定。</div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-q" type="button" aria-expanded="false">没有考古基础能加入吗？</button>
+    <div class="faq-a">可以。我们更看重耐心与尊重：愿意听老人把话说完，愿意为一个地点反复核对。加入后会安排线上基础培训，内容包括观察方法、记录规范与安全须知。</div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-q" type="button" aria-expanded="false">走访需要带什么装备？</button>
+    <div class="faq-a">记录本、笔、指北针、卷尺、相机或手机、饮用水和防滑鞋即可。绝不携带任何挖掘工具，这是部落的硬性规定。</div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-q" type="button" aria-expanded="false">可以推荐我们的村子来记录吗？</button>
+    <div class="faq-a">非常欢迎。请在下方提交联系方式并写清村名与大致位置，我们会按区域排期回访，并在走访前与村委会和老人沟通取得同意。</div>
+  </div>
+</section>
+
+</main>
+
+<section class="cta-band" id="join" aria-labelledby="joinTitle">
+  <div>
+    <h2 id="joinTitle">加入考古部落农村老头，一起记录乡土</h2>
+    <p>如果你所在的村子有老窑、老井、土梁、旧集市的名字还留在老人嘴里，或者你想参与田野记录与整理，留下联系方式，我们会尽快与你联系。</p>
+  </div>
+  <form class="cta-form" id="joinForm" novalidate>
+    <label for="joinContact" class="skip">联系方式</label>
+    <input id="joinContact" type="text" placeholder="邮箱或手机号" required>
+    <button type="submit">提交</button>
+    <p class="form-hint" id="formHint" role="status"></p>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>考古部落农村老头</h4>
+      <p style="font-size:.9rem;margin:0 0 .6rem">以农村老头为向导，以田野为课堂，持续记录古村遗址、陶石器与乡土口述历史。所有内容仅作记录与交流，不涉及任何标本交易。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#about">部落简介</a></li>
+        <li><a href="#records">田野记录</a></li>
+        <li><a href="#notes">手记与辨鉴</a></li>
+        <li><a href="#timeline">走访时间线</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>相关主题</h4>
+      <ul>
+        <li>田野考古记录方法</li>
+        <li>古村遗址分布核对</li>
+        <li>农村老人口述档案</li>
+        <li>陶片石器原地辨鉴</li>
+        <li>乡村生活方式与记忆</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2014–2026 考古部落农村老头 · 田野记录与乡土记忆</span>
+    <span>更新于 2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 / 收藏 状态变化 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var count = parseInt(likeBtn.dataset.count, 10) || parseInt(numEl.textContent, 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        count = Math.max(0, count - 1);
+        likeBtn.classList.remove('liked');
+        likeBtn.innerHTML = '♥ 赞 <span class="num">' + count + '</span>';
+        likeBtn.dataset.count = count;
+      }else{
+        count = count + 1;
+        likeBtn.classList.add('liked');
+        likeBtn.innerHTML = '♥ 已赞 <span class="num">' + count + '</span>';
+        likeBtn.dataset.count = count;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可在本机回看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var link = location.origin + location.pathname + (copyBtn.dataset.link || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制，欢迎分享');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 搜索 + 类别筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var grid = document.getElementById('cardGrid');
+  var emptyEl = null;
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.dataset.text || '') + ' ' + card.textContent;
+      var matchedKw = !kw || text.toLowerCase().indexOf(kw) !== -1;
+      var matchedCat = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var show = matchedKw && matchedCat;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(!emptyEl){
+      emptyEl = document.createElement('div');
+      emptyEl.className = 'empty';
+      emptyEl.textContent = '没有找到匹配的田野记录，换个地名或器物名称试试，比如“陶片”“窑”“台地”。';
+    }
+    if(visible === 0){
+      if(!grid.contains(emptyEl)) grid.appendChild(emptyEl);
+    }else if(grid.contains(emptyEl)){
+      grid.removeChild(emptyEl);
+    }
+  }
+
+  if(searchInput && searchBtn){
+    searchBtn.addEventListener('click', applyFilter);
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    if(!q) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿入口表单反馈 */
+  var joinForm = document.getElementById('joinForm');
+  var formHint = document.getElementById('formHint');
+  if(joinForm){
+    joinForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var input = document.getElementById('joinContact');
+      var val = (input.value || '').trim();
+      if(!val){
+        formHint.textContent = '请先填写邮箱或手机号，方便我们回访。';
+        input.focus();
+        return;
+      }
+      var isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      var isPhone = /^1[3-9]\d{9}$/.test(val);
+      if(!isEmail && !isPhone){
+        formHint.textContent = '格式看起来不太对，请填写常用邮箱或 11 位手机号。';
+        input.focus();
+        return;
+      }
+      formHint.textContent = '已收到！我们会在三个工作日内与您联系，请留意陌生来电或邮件。';
+      input.value = '';
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
