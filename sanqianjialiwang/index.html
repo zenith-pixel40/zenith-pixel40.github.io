@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三千佳丽网免费观看_高清影视资源在线_佳丽剧场</title>
+<meta name="description" content="三千佳丽网免费观看是专注国风宫廷与古装剧的在线观影站，提供高清正版片单、每日更新资讯、剧评解析与收藏追剧功能，畅快在线观看。">
+<meta name="keywords" content="三千佳丽网免费观看,在线观看,宫廷剧,古装剧,影视资源">
+<meta name="author" content="三千佳丽网">
+<meta property="og:title" content="三千佳丽网免费观看">
+<meta property="og:description" content="专注国风宫廷与古装影像的在线观影平台，高清资源、每日更新。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#8c2f4f;
+  --brand-2:#b8506e;
+  --brand-soft:#f7e9ee;
+  --ink:#1f2430;
+  --ink-2:#4b5263;
+  --line:#e4e0e6;
+  --bg:#fdfbfc;
+  --card:#ffffff;
+  --ok:#2f7d5f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw + 10px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+
+/* 顶栏 */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,251,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-in{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+}
+nav.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;
+  font-size:.92rem;color:var(--ink-2);transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a[aria-current="true"]{background:var(--brand-soft);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand);
+  border:1px solid #ecd2da;border-radius:10px;padding:.4rem .7rem;font-size:.85rem;
+}
+
+/* 搜索 */
+.search-wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem .7rem}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:12px;
+  background:#fff;color:var(--ink);font-size:.92rem;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(184,80,110,.15)}
+.search-box button{
+  background:var(--brand);color:#fff;border:none;border-radius:12px;padding:.6rem 1.1rem;
+  font-size:.92rem;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+.search-tip{font-size:.82rem;color:var(--ink-2);padding-top:.35rem;min-height:1.3em}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#3a1220 0%,#5d2036 45%,#8c2f4f 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero-in{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:clamp(2.4rem,6vw,4.6rem) 1.1rem clamp(2rem,5vw,3.4rem);
+  display:grid;gap:2rem;grid-template-columns:1.25fr .9fr;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.3;margin:0 0 .8rem;
+  letter-spacing:.4px;
+}
+.hero p{margin:0 0 1.2rem;color:#f4dfe6;max-width:46ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;
+  padding:.72rem 1.3rem;font-size:.94rem;border:1px solid transparent;transition:.2s;
+}
+.btn.primary{background:#fff;color:var(--brand);font-weight:700}
+.btn.primary:hover{background:var(--brand-soft)}
+.btn.ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;
+}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:.9rem 1rem;backdrop-filter:blur(6px);
+}
+.stat b{display:block;font-size:1.4rem;line-height:1.3;color:#fff}
+.stat span{font-size:.8rem;color:#f0d3dc}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.container{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.sec-title{font-size:clamp(1.25rem,2.4vw,1.7rem);margin:0 0 .4rem;color:var(--ink)}
+.sec-title span{color:var(--brand)}
+.sec-sub{color:var(--ink-2);margin:0 0 1.6rem;font-size:.94rem;max-width:70ch}
+
+/* 标签筛选 */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .95rem;font-size:.86rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e3cbd4}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9e3e6}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card .tagline{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(140,47,79,.86);color:#fff;
+  font-size:.72rem;padding:.15rem .55rem;border-radius:999px;letter-spacing:.3px;
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card h3{margin:0;font-size:1rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-2);font-size:.86rem;line-height:1.65}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;padding:.2rem 1rem .9rem;flex-wrap:wrap;
+}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.3rem .65rem;font-size:.79rem;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.active{background:var(--brand-soft);border-color:#e6c2ce;color:var(--brand);font-weight:600}
+.mini.liked{background:#fdeef2;border-color:#efb9c9;color:#b02a4d}
+
+/* 关于/双栏 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;margin:.6rem 0 0;color:var(--ink-2)}
+.split li{margin-bottom:.4rem}
+.split li b{color:var(--ink)}
+
+/* 资讯列表 */
+.news{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;transition:.25s;
+}
+.news-item:hover{border-color:#e3cbd4;box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--brand);letter-spacing:.4px}
+.news-item h3{margin:.35rem 0 .4rem;font-size:1rem}
+.news-item p{margin:0;color:var(--ink-2);font-size:.87rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:880px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;transition:.2s;
+}
+details[open]{border-color:#e3cbd4;box-shadow:0 6px 18px rgba(140,47,79,.07)}
+summary{
+  cursor:pointer;padding:.8rem 0;font-weight:600;font-size:.95rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700;transition:.2s}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 .9rem;color:var(--ink-2);font-size:.89rem;line-height:1.75}
+
+/* 互动条 */
+.engage{
+  background:var(--brand-soft);border-top:1px solid #eed6de;border-bottom:1px solid #eed6de;
+}
+.engage-in{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:center;
+  padding:1.2rem 1.1rem;text-align:center;
+}
+.engage p{margin:0;color:var(--brand);font-weight:600;font-size:.95rem;width:100%}
+.engage .mini{background:#fff}
+
+/* 页脚 */
+footer.site-foot{
+  background:#26141c;color:#dcc3cc;padding:2.4rem 0 1.4rem;margin-top:0;
+}
+.foot-grid{
+  max-width:1180px;margin:0 auto;padding:0 1.1rem;
+  display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1.2fr;
+}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.94rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.4rem;font-size:.85rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  max-width:1180px;margin:1.4rem auto 0;padding:.9rem 1.1rem 0;
+  border-top:1px solid rgba(255,255,255,.12);font-size:.8rem;color:#b99aa6;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:80;
+  background:var(--brand);color:#fff;border:none;border-radius:50%;
+  width:46px;height:46px;font-size:1.05rem;box-shadow:0 8px 22px rgba(140,47,79,.35);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#26141c;color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 1.1rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.1rem}
+  nav.main-nav a{padding:.6rem .8rem;font-size:.96rem}
+  .head-in{padding:.65rem 1rem}
+  .search-box{gap:.4rem}
+  .search-box button{padding:.6rem .9rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+  .foot-grid{grid-template-columns:1fr}
+  .to-top{width:42px;height:42px}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>三千佳丽网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#library">影视片单</a></li>
+        <li><a href="#story">平台故事</a></li>
+        <li><a href="#news">观影资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="search-wrap">
+    <div class="search-box" role="search">
+      <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索片单</label>
+      <input id="q" type="search" placeholder="搜索剧名、朝代或题材，如：宫斗、唐风、悬疑" autocomplete="off">
+      <button type="button" id="searchBtn">筛选</button>
+    </div>
+    <div class="search-tip" id="searchTip" aria-live="polite">共收录 8 部代表作，可按题材筛选或直接输入关键词查找。</div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <h1>三千佳丽网免费观看，把国风宫廷剧搬进你的日常</h1>
+      <p>从盛唐宫宴到明制衣冠，从女官权谋到市井烟火，三千佳丽网免费观看为观众整理了一批节奏扎实、服化考究的古装与宫廷题材影像。高清画质、分类清晰、每日更新，随时进入一段可以细细品味的东方故事。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#library">浏览热门片单</a>
+        <a class="btn ghost" href="#faq">看剧常见疑问</a>
+      </div>
+    </div>
+    <div class="hero-stats" aria-label="平台数据">
+      <div class="stat"><b>8+</b><span>精选宫廷古装栏目</span></div>
+      <div class="stat"><b>1200h</b><span>累计可观看时长</span></div>
+      <div class="stat"><b>每日</b><span>新片与资讯更新</span></div>
+      <div class="stat"><b>1080P</b><span>主流高清清晰度</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="library">
+  <div class="container">
+    <h2 class="sec-title">热门<span>片单</span> · 三千佳丽网免费观看片库</h2>
+    <p class="sec-sub">按题材标签快速定位想看的类型，点击卡片下方按钮即可收藏或点赞，状态会即时保存到当前浏览会话。</p>
+
+    <div class="chips" id="chips" role="group" aria-label="题材标签筛选">
+      <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="宫廷" aria-pressed="false">宫廷</button>
+      <button class="chip" data-filter="权谋" aria-pressed="false">权谋</button>
+      <button class="chip" data-filter="市井" aria-pressed="false">市井</button>
+      <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+      <button class="chip" data-filter="爱情" aria-pressed="false">爱情</button>
+    </div>
+
+    <div class="grid" id="grid">
+
+      <article class="card" data-title="长安月照宫墙 唐风华服宫廷剧" data-tags="宫廷">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1523731407965-2430cd12f5e4?auto=format&fit=crop&w=900&q=70" alt="长安月照宫墙剧照：盛唐宫殿屋檐与灯火" loading="lazy">
+          <span class="tagline">宫廷</span>
+        </figure>
+        <div class="card-body">
+          <h3>长安月照宫墙</h3>
+          <p>以盛唐尚宫局为背景，讲述女官在制度与情义之间的取舍，服饰与礼仪细节考究。</p>
+        </div>
+        <div class="card-foot">
+          <button class="mini" data-like="0">👍 点赞 <b>128</b></button>
+          <button class="mini" data-fav="0">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-title="锦帔策 明代女官权谋" data-tags="权谋 宫廷">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1508615039623-a25605d2b022?auto=format&fit=crop&w=900&q=70" alt="锦帔策剧照：古装人物立于长廊之中" loading="lazy">
+          <span class="tagline">权谋</span>
+        </figure>
+        <div class="card-body">
+          <h3>锦帔策</h3>
+          <p>明制衣冠下的朝堂博弈，线索严密，从一封奏疏牵出整个内廷的隐秘账册。</p>
+        </div>
+        <div class="card-foot">
+          <button class="mini" data-like="0">👍 点赞 <b>96</b></button>
+          <button class="mini" data-fav="0">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-title="汴京烟火 宋城市井生活剧" data-tags="市井 爱情">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="汴京烟火剧照：夜市灯笼与临街铺面" loading="lazy">
+          <span class="tagline">市井</span>
+        </figure>
+        <div class="card-body">
+          <h3>汴京烟火</h3>
+          <p>以茶坊、绣楼与瓦舍串起普通人的四季，讲的是柴米油盐里的情义与生意经。</p>
+        </div>
+        <div class="card-foot">
+          <button class="mini" data-like="0">👍 点赞 <b>173</b></button>
+          <button class="mini" data-fav="0">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-title="绮罗夜宴 古装宫廷悬疑" data-tags="悬疑 宫廷">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=70" alt="绮罗夜宴剧照：夜宴厅堂中的烛光与屏风" loading="lazy">
+          <span class="tagline">悬疑</span>
+        </figure>
+        <div class="card-body">
+          <h3>绮罗夜宴</h3>
+          <p>一场宫宴中途生变，六位女子各持一半真相，叙事层层反转，适合喜欢解谜的观众。</p>
+        </div>
+        <div class="card-foot">
+          <button class="mini" data-like="0">👍 点赞 <b>141</b></button>
+          <button class="mini" data-fav="0">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-title="玉阶春信 宫廷爱情故事" data-tags="爱情 宫廷">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="玉阶春信剧照：古装女子手持书信立于庭院" loading="lazy">
+          <span class="tagline">爱情</span>
+        </figure>
+        <div class="card-body">
+          <h3>玉阶春信</h3>
+          <p>三年的通信与错过，把一段克制的情感写得干净，台词留白多、配乐清雅。</p>
+        </div>
+        <div class="card-foot">
+          <button class="mini" data-like="0">👍 点赞 <b>88</b></button>
+          <button class="mini" data-fav="0">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-title="青雀台 都城营造权谋" data-tags="权谋 市井">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="青雀台剧照：都城城楼与工地脚手架" loading="lazy">
+          <span class="tagline">权谋</span>
+        </figure>
+        <div class="card-body">
+          <h3>青雀台</h3>
+          <p>以营造一座高台为主线，工料、账目与人情交错，讲清一门手艺如何牵动一座城。</p>
+        </div>
+        <div class="card-foot">
+          <button class="mini" data-like="0">👍 点赞 <b>119</b></button>
+          <button class="mini" data-fav="0">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-title="素衣记 民间奇案悬疑" data-tags="悬疑 市井">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&w=900&q=70" alt="素衣记剧照：旧书案与散落的卷宗" loading="lazy">
+          <span class="tagline">悬疑</span>
+        </figure>
+        <div class="card-body">
+          <h3>素衣记</h3>
+          <p>一位女仵作与一册旧卷宗，把三桩看似无关的旧案重新缝在一起，逻辑自洽。</p>
+        </div>
+        <div class="card-foot">
+          <button class="mini" data-like="0">👍 点赞 <b>74</b></button>
+          <button class="mini" data-fav="0">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-title="十二楼台 群像爱情与宫廷日常" data-tags="爱情 宫廷 市井">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=900&q=70" alt="十二楼台剧照：古建筑群在晨雾中的轮廓" loading="lazy">
+          <span class="tagline">群像</span>
+        </figure>
+        <div class="card-body">
+          <h3>十二楼台</h3>
+          <p>十二位女子各守一座楼台，群像叙事轻巧，适合碎片时间一集一集慢慢看。</p>
+        </div>
+        <div class="card-foot">
+          <button class="mini" data-like="0">👍 点赞 <b>205</b></button>
+          <button class="mini" data-fav="0">☆ 收藏</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="container">
+    <h2 class="sec-title">平台<span>故事</span> · 我们如何挑选每一部作品</h2>
+    <p class="sec-sub">三千佳丽网免费观看并不是一个“什么都放”的站。它更像一间小而稳的选片室，只收那些经得起二刷的宫廷与古装影像。</p>
+    <div class="split">
+      <div>
+        <p>我们相信，真正让人愿意反复回看的古装作品，靠的不是噱头，而是细节的分寸感。服制是否合朝代、礼仪是否说得通、女性角色是否有自己的判断与行动逻辑，这些是我们筛选片单时最先看的三件事。</p>
+        <p>因此，页面上架的每一部作品，都会经过题材标注、内容简介撰写的整理流程，让你在点开之前就知道它的叙事重心：是朝堂权谋，是市井烟火，还是克制的儿女心事。</p>
+        <ul>
+          <li><b>片源高清：</b>以 1080P 为主，画面稳定，字幕清晰可读。</li>
+          <li><b>更新规律：</b>每周固定时间补充新片与剧评短讯，节奏稳定。</li>
+          <li><b>分类严谨：</b>宫廷、权谋、市井、悬疑、爱情五类标签，支持一键筛选。</li>
+          <li><b>观看轻量：</b>页面体积控制得当，移动网络下也能快速打开。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1533669955142-6a73332af4db?auto=format&fit=crop&w=900&q=70" alt="三千佳丽网选片室：桌面上的剧本与钢笔" loading="lazy">
+        <figcaption style="font-size:.8rem;color:var(--ink-2);padding:.5rem .2rem 0">选片室的日常：读剧本、记笔记、再决定是否上架。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="news" style="background:#fbf6f8">
+  <div class="container">
+    <h2 class="sec-title">观影<span>资讯</span> · 近期片单动态</h2>
+    <p class="sec-sub">以下为本站整理的近期动态，涉及新片上线、专题策划与修复重映，供你在浏览片单之余了解背景。</p>
+    <div class="news">
+      <article class="news-item">
+        <time datetime="2026-12-02">2026-12-02</time>
+        <h3>《长安月照宫墙》完成画质修复</h3>
+        <p>本次修复重点处理夜景噪点与宫灯高光过曝，整体观感更接近当年的放映质感，章回字幕也重新校对。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-28">2026-11-28</time>
+        <h3>明代衣冠专题上线</h3>
+        <p>专题围绕《锦帔策》展开，补充了补子、马面裙与冠饰的基础知识，帮助观众看懂人物身份与场合。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-21">2026-11-21</time>
+        <h3>悬疑题材双片联播</h3>
+        <p>《绮罗夜宴》与《素衣记》组成夜读单元，两部作品都从女性视角切入，不靠惊吓，靠推理推进。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-14">2026-11-14</time>
+        <h3>市井生活单元开播</h3>
+        <p>《汴京烟火》与《十二楼台》共同组成日常向单元，讲述更贴近普通人的吃穿用度与往来人情。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-06">2026-11-06</time>
+        <h3>片单标签系统升级</h3>
+        <p>本站在原有题材分类基础上补充了关键词搜索，输入朝代、人物身份或题材即可快速定位，减少翻找成本。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-10-30">2026-10-30</time>
+        <h3>观剧笔记栏目征稿</h3>
+        <p>欢迎观众写下自己的二刷感受与细节考据，优秀的笔记会被整理进对应作品页面，与更多同好分享。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="engage">
+  <div class="engage-in">
+    <p>喜欢今天的片单？把这一页分享给同样爱看古装剧的朋友</p>
+    <button class="mini" id="likeAll">👍 为本站片单点赞 <b id="likeAllNum">438</b></button>
+    <button class="mini" id="copyLink">🔗 复制本页链接</button>
+    <button class="mini" id="shareBtn">📤 分享给朋友</button>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <h2 class="sec-title">常见<span>问题</span> · 关于三千佳丽网免费观看</h2>
+    <p class="sec-sub">以下问题来自观众的常见咨询，点击标题即可展开查看答复。</p>
+    <div class="faq">
+      <details>
+        <summary>三千佳丽网免费观看需要注册账号吗？</summary>
+        <p>浏览片单与查看简介无需注册。收藏与点赞状态会保存在当前浏览会话中，刷新页面后可能重置，方便你快速整理偏好。</p>
+      </details>
+      <details>
+        <summary>片库主要收录哪些题材？</summary>
+        <p>以宫廷、权谋、市井、悬疑、爱情五类为主，多数作品是古装背景下的女性群像与人物成长故事，兼顾叙事密度与视觉质感。</p>
+      </details>
+      <details>
+        <summary>为什么有些作品只有简介没有片源？</summary>
+        <p>部分作品处于版权或修复流程中，我们会在确认画质与字幕质量后上架。若你感兴趣，可先点击收藏，上架后就能第一时间在片单中找到它。</p>
+      </details>
+      <details>
+        <summary>在手机上打开会卡吗？</summary>
+        <p>页面采用流式布局与图片懒加载，移动网络下也能较顺畅地加载。若你处于弱网环境，建议开启流畅清晰度，减少等待时间。</p>
+      </details>
+      <details>
+        <summary>如何给片单写观剧笔记？</summary>
+        <p>页面底部的分享与复制入口可以把你喜欢的作品链接发给同好；我们也会定期整理观众反馈，把有代表性的笔记补充进作品介绍。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div>
+      <h4>三千佳丽网免费观看</h4>
+      <p style="font-size:.85rem;margin:0;color:#c9aebb">专注国风宫廷与古装影像的在线观影平台，用清晰的分类与克制的选片，为你留出一段安静的观剧时间。</p>
+    </div>
+    <div>
+      <h4>片单导航</h4>
+      <ul>
+        <li><a href="#library">宫廷剧片单</a></li>
+        <li><a href="#library">权谋题材</a></li>
+        <li><a href="#library">市井生活</a></li>
+        <li><a href="#library">悬疑推理</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容栏目</h4>
+      <ul>
+        <li><a href="#story">平台故事</a></li>
+        <li><a href="#news">观影资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关于观看</h4>
+      <ul>
+        <li>高清画质 · 稳定更新</li>
+        <li>多端适配 · 移动优先</li>
+        <li>标签筛选 · 快速定位</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 三千佳丽网 · 保留所有权利</span>
+    <span>本页内容为平台介绍与片单整理，仅供浏览参考</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"三千佳丽网",
+  "alternateName":"三千佳丽网免费观看",
+  "url":"https://www.example.com/",
+  "description":"三千佳丽网免费观看是专注国风宫廷与古装剧的在线观影站，提供高清正版片单、每日更新资讯与剧评解析。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"三千佳丽网",
+    "description":"国风宫廷与古装影像在线观影平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = document.querySelectorAll('#grid .card');
+  var searchTip = document.getElementById('searchTip');
+  var input = document.getElementById('q');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) > -1;
+      var qOk = q === '' || title.indexOf(q) > -1 || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      searchTip.textContent = '没有找到匹配的片单，试试“宫廷”“悬疑”或“长安”等关键词。';
+    }else{
+      searchTip.textContent = '当前显示 ' + visible + ' 部作品' + (currentTag === '全部' ? '' : '（题材：' + currentTag + '）');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  input.addEventListener('input', applyFilter);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 卡片点赞 / 收藏 */
+  document.querySelectorAll('#grid .card').forEach(function(card){
+    var likeBtn = card.querySelector('[data-like]');
+    var favBtn = card.querySelector('[data-fav]');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var numEl = likeBtn.querySelector('b');
+        var n = parseInt(numEl.textContent, 10) || 0;
+        var liked = likeBtn.classList.toggle('liked');
+        numEl.textContent = liked ? n + 1 : n - 1;
+        showToast(liked ? '已点赞，谢谢你的支持' : '已取消点赞');
+      });
+    }
+
+    if(favBtn){
+      favBtn.addEventListener('click', function(){
+        var fav = favBtn.classList.toggle('active');
+        favBtn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+        showToast(fav ? '已加入收藏，稍后可继续查看' : '已取消收藏');
+      });
+    }
+  });
+
+  /* 全局点赞 */
+  var likeAll = document.getElementById('likeAll');
+  var likeAllNum = document.getElementById('likeAllNum');
+  var allLiked = false;
+  likeAll.addEventListener('click', function(){
+    var n = parseInt(likeAllNum.textContent, 10) || 0;
+    allLiked = !allLiked;
+    likeAllNum.textContent = allLiked ? n + 1 : n - 1;
+    likeAll.classList.toggle('liked', allLiked);
+    showToast(allLiked ? '感谢为片单点赞' : '已取消点赞');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '三千佳丽网免费观看 · 国风宫廷与古装片单',
+        url: window.location.href
+      }).catch(function(){});
+    }else{
+      showToast('可复制本页链接后发送给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = mainNav.querySelectorAll('a');
+  var sections = ['top','library','story','news','faq'].map(function(id){ return document.getElementById(id); });
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var current = 'top';
+    sections.forEach(function(sec){
+      if(sec && sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      if(href === current){ a.setAttribute('aria-current','true'); }
+      else{ a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
